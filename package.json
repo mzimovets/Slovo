@@ -1,0 +1,17 @@
+{
+  "name": "slovo-reader",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/hero-ui.jsx --bundle --format=esm --minify --legal-comments=linked --outfile=assets/hero-ui.js && tailwindcss -i ./src/hero-ui.css --minify -o ./assets/hero-ui.css"
+  },
+  "dependencies": {
+    "@heroui/react": "3.2.9",
+    "@heroui/styles": "3.2.9",
+    "@tailwindcss/cli": "4.3.5",
+    "esbuild": "0.27.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Слово — Библия с толкованиями",
+  "short_name": "Слово",
+  "description": "Синодальный перевод Библии с толкованиями к стихам, закладками и чтением офлайн.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f4eb",
+  "theme_color": "#f8f4eb",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Недавнее", "url": "./#recent" },
+    { "name": "Мой прогресс", "url": "./#progress" }
+  ]
+}
